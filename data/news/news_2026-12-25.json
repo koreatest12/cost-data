@@ -1,0 +1,1662 @@
+{
+  "meta": {
+    "date": "2026-12-25",
+    "timestamp": "2026-12-25 03:14:05",
+    "stats": {
+      "total": 235,
+      "categories": {
+        "PORTAL_KEYWORD": 0,
+        "GLOBAL_TIER_1": 105,
+        "CLOUD_&_VENDOR": 110,
+        "KOREA_OFFICIAL": 20
+      }
+    }
+  },
+  "articles": [
+    {
+      "source": "BleepingComputer",
+      "category": "GLOBAL_TIER_1",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "GLOBAL_TIER_1",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "GLOBAL_TIER_1",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "GLOBAL_TIER_1",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "GLOBAL_TIER_1",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "GLOBAL_TIER_1",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "GLOBAL_TIER_1",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "GLOBAL_TIER_1",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "GLOBAL_TIER_1",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "GLOBAL_TIER_1",
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "GLOBAL_TIER_1",
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "GLOBAL_TIER_1",
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "GLOBAL_TIER_1",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "GLOBAL_TIER_1",
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "GLOBAL_TIER_1",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "GLOBAL_TIER_1",
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+      "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+      "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+      "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "Healthcare Gets New AI-Focused Playbooks",
+      "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+      "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+      "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+      "date": "2027-02-09T16:00:00.000Z"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "Identity Security 2027: Four Predictions and Recommendations",
+      "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
+      "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+      "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "How SelectQuote Turned Compliance Into Better Access Control",
+      "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "America's Cybersecurity Wake-Up Call",
+      "link": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+      "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+      "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+      "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "GLOBAL_TIER_1",
+      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+      "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "GLOBAL_TIER_1",
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "GLOBAL_TIER_1",
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "GLOBAL_TIER_1",
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "GLOBAL_TIER_1",
+      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+      "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "GLOBAL_TIER_1",
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "GLOBAL_TIER_1",
+      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+      "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "GLOBAL_TIER_1",
+      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+      "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "GLOBAL_TIER_1",
+      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "GLOBAL_TIER_1",
+      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+      "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "GLOBAL_TIER_1",
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+      "link": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Cybersecurity leaders are not alright",
+      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+      "link": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "MetLife confirms data breach after November cyberattack",
+      "link": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "link": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "link": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "link": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Allstate’s website is down again, while agents complain of continued outages",
+      "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+      "link": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "link": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+      "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+      "link": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "TechCrunch Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
+      "link": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+      "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+      "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
+      "link": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+      "link": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
+      "link": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
+      "link": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
+      "link": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
+      "link": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
+      "link": "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+      "link": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
+      "link": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter",
+      "link": "https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening",
+      "link": "https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Wired Security",
+      "category": "GLOBAL_TIER_1",
+      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+      "link": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Inside the new architecture behind AWS Continuum for Penetration Testing",
+      "link": "https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope",
+      "link": "https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "AWS achieves 2026 C5 Type 2 attestation report with 186 services in scope",
+      "link": "https://aws.amazon.com/blogs/security/aws-achieves-2026-c5-type-2-attestation-report-with-186-services-in-scope/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Introducing the new rule management experience in the AWS WAF console",
+      "link": "https://aws.amazon.com/blogs/security/introducing-the-new-rule-management-experience-in-the-aws-waf-console/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
+      "link": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Managing vulnerabilities across the software lifecycle on AWS",
+      "link": "https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
+      "link": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "How AWS and OpenAI created a more secure training environment for frontier models",
+      "link": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "What to do when you suspect a security event in your AWS account",
+      "link": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Accelerating PQC migration on AWS",
+      "link": "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Introducing the Landing Zone Accelerator on AWS Universal Configuration and LZA Compliance Workbook",
+      "link": "https://aws.amazon.com/blogs/security/introducing-the-landing-zone-accelerator-on-aws-universal-configuration-and-lza-compliance-workbook/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
+      "link": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment",
+      "link": "https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "AWS Organizations adds one-time passcode verification for accepting organization invitations",
+      "link": "https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "2026 ISO and CSA STAR certificates now available with two additional services",
+      "link": "https://aws.amazon.com/blogs/security/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
+      "link": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS",
+      "link": "https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Introducing AWS Credential Daemon",
+      "link": "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AWS Security Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
+      "link": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Chromium CVE-2026-141687: Use after free in SVG in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141687",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Chromium CVE-2026-141701: Use after free in Chromoting in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141701",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Chromium CVE-2026-141714: Use after free in FedCM in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141714",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Chromium CVE-2026-141726: Out of bounds read in FileSystem in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141726",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Chromium CVE-2026-141760: Out of bounds write in Loader in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141760",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Chromium CVE-2026-141774: Use after free in Safebrowsing in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141774",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Chromium CVE-2026-141782: Use after free in Bluetooth in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141782",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Chromium CVE-2026-141766: Use after free in Network in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141766",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Chromium CVE-2026-141859: Use after free in FedCM in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141859",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Chromium CVE-2026-141849: Uninitialized resource in GPU in Google Chrome on on Windows",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141849",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Chromium CVE-2026-141843: Use after free in PDF in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141843",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Chromium CVE-2026-141889: Use after free in Plugins in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141889",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Chromium CVE-2026-141882: Use after free in Input in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141882",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Chromium CVE-2026-141881: Use after free in Animation in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141881",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Chromium CVE-2026-141906: Out of bounds read in FileSystem in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141906",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Microsoft Security",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Chromium CVE-2026-141891: Information leak in Input in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141891",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Google Project Zero",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+      "link": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Google Project Zero",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+      "link": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Google Project Zero",
+      "category": "CLOUD_&_VENDOR",
+      "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
+      "link": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Google Project Zero",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Policy and Disclosure: 2026 Edition",
+      "link": "https://projectzero.google/2026/11/disclosure-policy.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Google Project Zero",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines",
+      "link": "https://projectzero.google/2026/10/fuzzing-v-AI.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Google Project Zero",
+      "category": "CLOUD_&_VENDOR",
+      "title": "How to fix a bug in a fix",
+      "link": "https://projectzero.google/2026/10/emergency-patching.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Google Project Zero",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Windows Exploitation Techniques: Dangling COM Object Registrations",
+      "link": "https://projectzero.google/2026/09/windows-dangling-com.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Google Project Zero",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Testing race conditions with memory access tracing and stack-based delay injection",
+      "link": "https://projectzero.google/2026/09/maccconc-race-condition.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Google Project Zero",
+      "category": "CLOUD_&_VENDOR",
+      "title": "A 0-click exploit chain for the Pixel 10: When a Door Closes, a Window Opens",
+      "link": "https://projectzero.google/2026/05/pixel-10-exploit.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Google Project Zero",
+      "category": "CLOUD_&_VENDOR",
+      "title": "On the Effectiveness of Mutational Grammar Fuzzing",
+      "link": "https://projectzero.google/2026/03/mutational-grammar-fuzzing.html",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "category": "CLOUD_&_VENDOR",
+      "title": "2026 Wrapped: Unit 42 Insights Edition",
+      "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "category": "CLOUD_&_VENDOR",
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "link": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+      "link": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "category": "CLOUD_&_VENDOR",
+      "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+      "link": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "category": "CLOUD_&_VENDOR",
+      "title": "The Future of OAuth Threats",
+      "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "link": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+      "link": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "category": "CLOUD_&_VENDOR",
+      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+      "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "category": "CLOUD_&_VENDOR",
+      "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
+      "link": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+      "link": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "category": "CLOUD_&_VENDOR",
+      "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+      "link": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Perspectives on the Cryptographic Threat Horizon",
+      "link": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+      "link": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+      "link": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+      "link": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "link": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "link": "https://blog.cloudflare.com/autonomous-waf/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "link": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Introducing global rate limiting",
+      "link": "https://blog.cloudflare.com/global-rate-limiting/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Observing BGP during an RPKI outage",
+      "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "A year in milliseconds: 2026 Radar Year in Review",
+      "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "link": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+      "link": "https://blog.cloudflare.com/crawler-waste-freshness/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Programmable Flow Protection is now generally available",
+      "link": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "link": "https://blog.cloudflare.com/pq-your-domain/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "link": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "What we learned from scaling Git to 40 million repos in 3 months",
+      "link": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+      "link": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+      "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+      "link": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+      "link": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+      "link": "https://blog.cloudflare.com/freedom-on-the-net/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Making sites using Cloudflare easier to find",
+      "link": "https://blog.cloudflare.com/ai-discovery/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Kaspersky Securelist",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+      "link": "https://securelist.com/operation-system-vulnerability-management/122477/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Kaspersky Securelist",
+      "category": "CLOUD_&_VENDOR",
+      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+      "link": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Kaspersky Securelist",
+      "category": "CLOUD_&_VENDOR",
+      "title": "How I taught a fly to detect vishing emails",
+      "link": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Kaspersky Securelist",
+      "category": "CLOUD_&_VENDOR",
+      "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
+      "link": "https://securelist.com/structured-approach-to-siem-operations/122372/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Kaspersky Securelist",
+      "category": "CLOUD_&_VENDOR",
+      "title": "A new Rekoobe variant seen in the wild",
+      "link": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Kaspersky Securelist",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Threat landscape for industrial automation systems. Q3 2026",
+      "link": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Kaspersky Securelist",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
+      "link": "https://securelist.com/python-pickle-exploitation/122317/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Kaspersky Securelist",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+      "link": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Kaspersky Securelist",
+      "category": "CLOUD_&_VENDOR",
+      "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
+      "link": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Kaspersky Securelist",
+      "category": "CLOUD_&_VENDOR",
+      "title": "How we use ML tools to detect lateral movement",
+      "link": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Pour one out for our incident response friends",
+      "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Bridging PR and cyber research with Blake Thompson Heuer",
+      "link": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Microsoft Releases Update to Address CVE-2026-105519",
+      "link": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Planning for the holidays, and your next cybersecurity event",
+      "link": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "CLOUD_&_VENDOR",
+      "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+      "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+      "link": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "CLOUD_&_VENDOR",
+      "title": "The Good Chocolate",
+      "link": "https://blog.talosintelligence.com/the-good-chocolate/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+      "link": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "CLOUD_&_VENDOR",
+      "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+      "link": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
+      "link": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "CLOUD_&_VENDOR",
+      "title": "The Great Escape: Tradecraft insights from an agentic swarm",
+      "link": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "CLOUD_&_VENDOR",
+      "title": "Securing Grandma's groceries with Pierre Cadieux",
+      "link": "https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "CLOUD_&_VENDOR",
+      "title": "The internet needs a nap (and you do, too)",
+      "link": "https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "CLOUD_&_VENDOR",
+      "title": "The challenge of defending against bulletproof dead drops on public blockchains",
+      "link": "https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "CLOUD_&_VENDOR",
+      "title": "UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing",
+      "link": "https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "Ransom & Dark Web Issues 2026년 12월 4주차",
+      "link": "https://asec.ahnlab.com/ko/97313/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "PHP2Shell 이후 석 달 연속 Critical : PHP 2026년 12월 17일 보안 릴리스 치명적 취약점 5건 정리",
+      "link": "https://asec.ahnlab.com/ko/97276/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "2026년 11월 주요 APT 그룹 동향",
+      "link": "https://asec.ahnlab.com/ko/97206/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "NemesIIS 공격이 IIS 서버에 남긴 흔적: 웹쉘 7,366개, w3wp.exe 의심 실행 최대 31배 증가",
+      "link": "https://asec.ahnlab.com/ko/97157/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "NemesIIS (CVE-2026-142748) 취약점 분석",
+      "link": "https://asec.ahnlab.com/ko/97174/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "해상운송 관련 화물 운송 서류 확인 요청으로 위장하여 유포 중인 피싱 메일 주의",
+      "link": "https://asec.ahnlab.com/ko/97143/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "Ransom & Dark Web Issues 2026년 12월 3주차",
+      "link": "https://asec.ahnlab.com/ko/97150/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "파일은 잠겼는데 랜섬웨어는 어디로 사라졌을까?",
+      "link": "https://asec.ahnlab.com/ko/97152/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "2026년 11월 다크웹 이슈 동향 보고서",
+      "link": "https://asec.ahnlab.com/ko/97128/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "2026년 11월 다크웹 위협 행위자 동향 보고서",
+      "link": "https://asec.ahnlab.com/ko/97130/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "2026년 11월 다크웹 침해사고 동향 보고서",
+      "link": "https://asec.ahnlab.com/ko/97129/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "Ransom & Dark Web Issues 2026년 12월 2주차",
+      "link": "https://asec.ahnlab.com/ko/97032/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "2026년 사이버 위협 동향 및 2027년 전망",
+      "link": "https://asec.ahnlab.com/ko/97034/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "nginx2root 취약점과 공격 흔적 분석",
+      "link": "https://asec.ahnlab.com/ko/96988/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "2026년 10월 국내외 금융권 관련 보안 이슈",
+      "link": "https://asec.ahnlab.com/ko/96883/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "Ransom & Dark Web Issues 2026년 12월 1주차",
+      "link": "https://asec.ahnlab.com/ko/96889/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "주식 거래 프로그램에 숨은 두 백도어의 정체는?",
+      "link": "https://asec.ahnlab.com/ko/96899/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "SoftwareOK 공식 사이트를 통한 S/W 공급망 공격: Q-Dir 및 DesktopOK 설치 파일 변조",
+      "link": "https://asec.ahnlab.com/ko/96826/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "Ransom & Dark Web Issues 2026년 11월 4주차",
+      "link": "https://asec.ahnlab.com/ko/96756/",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "AhnLab ASEC",
+      "category": "KOREA_OFFICIAL",
+      "title": "BYOVD를 통한 국내 보안 제품 무력화 시도: 정상 AI 도구로 위장한 악성코드 유포 주의",
+      "link": "https://asec.ahnlab.com/ko/96707/",
+      "date": "2026-12-25"
+    }
+  ]
+}
