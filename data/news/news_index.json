@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 03:14:05",
+  "last_updated": "2026-12-26 03:05:35",
   "description": "Daily Security News Index - Cumulative news data generated every morning at 08:00 KST",
   "sources": {
     "global": [
@@ -17,6 +17,16 @@
     ]
   },
   "dates": [
+    {
+      "date": "2026-12-26",
+      "total": 255,
+      "details": {
+        "PORTAL_KEYWORD": 0,
+        "GLOBAL_TIER_1": 105,
+        "CLOUD_&_VENDOR": 110,
+        "KOREA_OFFICIAL": 40
+      }
+    },
     {
       "date": "2026-12-25",
       "total": 235,
